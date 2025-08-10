@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: contactbook
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn ecommerce_project.wsgi
+    envVars:
+      - key: SECRET_KEY
+        value: your-django-secret-key
+      - key: DEBUG
+        value: False
+      - key: EMAIL_HOST_USER
+        value: mathi.v.r.1990@gmail.com
+      - key: EMAIL_HOST_PASSWORD
+        value:xwoytgqympokupqh
+      - key: ADMIN_EMAIL
+        value: mathi.v.r.1990@example.com
